@@ -17,10 +17,10 @@ I build things where physics meets code: custom sensor hardware, the Python that
 | Project | What it is | Live |
 | :--- | :--- | :--- |
 | **[Gaia Sentinel](https://arvindhan.com/project/gaia-sentinel)** | IoT environmental monitoring with custom hardware for air and water quality, with alerts. 1st place, school project competition (2023). | [gaiasentinel.online](https://gaiasentinel.online) |
-| **[C12 Tracker](https://arvindhan.com/project/c12-tracker)** | Study, revision and exam-readiness tracker for CBSE Classes 9 to 12. | [c12tracker](https://c12tracker.gaiasentinel.online) |
 | **[Gaia Transfer](https://arvindhan.com/project/gaia-transfer)** | Peer-to-peer, browser-to-browser file transfer with AES-256 encryption. | [transfer](https://transfer.gaiasentinel.online) |
 | **[Deploy](https://arvindhan.com/project/deploy)** | Deployment platform that detects the framework and puts it live. | [deploy](https://deploy.gaiasentinel.online) |
 | **[Hey Gaia](https://arvindhan.com/project/hey-gaia)** | Raspberry Pi voice assistant for smart home control. | [heygaia](https://heygaia.gaiasentinel.online) |
+| **[C12 Tracker](https://arvindhan.com/project/c12-tracker)** | Study, revision and exam-readiness tracker for CBSE Classes 9 to 12. | [c12tracker](https://c12tracker.gaiasentinel.online) |
 | **[Music](https://arvindhan.com/project/music)** | Music streaming app with playlists and lofi coding sessions. | [music](https://music.gaiasentinel.online) |
 | **[Sandipani Vidyalaya](https://arvindhan.com/project/sandipani)** | Official website for a CBSE school. | [site](https://sandipani2.gaiasentinel.online) |
 | **[Sri Krishna Enterprises](https://arvindhan.com/project/sri-krishna)** | Website for a silk and traditional fabrics showroom in Chennai. | [srikrishnas.store](https://srikrishnas.store) |
