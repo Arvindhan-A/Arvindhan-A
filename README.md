@@ -16,14 +16,14 @@ I build things where physics meets code: custom sensor hardware, the Python that
 
 | Project | What it is | Live |
 | :--- | :--- | :--- |
-| **[Gaia Sentinel](https://arvindhan.com/project/gaia-sentinel)** | IoT environmental monitoring with custom hardware for air and water quality, with alerts. 1st place, school project competition (2023). | [gaiasentinel.online](https://gaiasentinel.online) |
-| **[Gaia Transfer](https://arvindhan.com/project/gaia-transfer)** | Peer-to-peer, browser-to-browser file transfer with AES-256 encryption. | [transfer](https://transfer.gaiasentinel.online) |
-| **[Deploy](https://arvindhan.com/project/deploy)** | Deployment platform that detects the framework and puts it live. | [deploy](https://deploy.gaiasentinel.online) |
-| **Hey Gaia** | Raspberry Pi voice assistant for smart home control. | [heygaia](https://heygaia.gaiasentinel.online) |
-| **[C12 Tracker](https://arvindhan.com/project/c12-tracker)** | Study, revision and exam-readiness tracker for CBSE Classes 9 to 12. | [c12tracker](https://c12tracker.gaiasentinel.online) |
+| **[Gaia Sentinel](https://arvindhan.com/project/gaia-sentinel)** | IoT environmental monitoring with custom hardware for air and water quality, with alerts. 1st place, school project competition (2023). | [Gaia Sentinel](https://all.gaiake.com/project/gaia-sentinel) |
+| **[Gaia Transfer](https://arvindhan.com/project/gaia-transfer)** | Peer-to-peer, browser-to-browser file transfer with AES-256 encryption. | [transfer](https://transfer.gaiake.com) |
+| **[Deploy](https://arvindhan.com/project/deploy)** | Deployment platform that detects the framework and puts it live. | [deploy](https://deploy.gaiake.com) |
+| **Hey Gaia** | Raspberry Pi voice assistant for smart home control. | [heygaia](https://all.gaiake.com/project/hey-gaia) |
+| **[C12 Tracker](https://arvindhan.com/project/c12-tracker)** | Study, revision and exam-readiness tracker for CBSE Classes 9 to 12. | [c12tracker](https://c12tracker.gaiake.com) |
 | **[Shxlxw Music](https://arvindhan.com/project/shxlxw-music)** | Self-hosted music streaming: a native Android app and a web player with synced lyrics. | [music](https://music.arvindhan.com) |
 | **[Astle Study](https://arvindhan.com/project/astle-study)** | Native Android app for StudyNest, with chats, groups and voice calls. | In development |
-| **[Sandipani Vidyalaya](https://arvindhan.com/project/sandipani)** | Official website for a CBSE school. | [site](https://sandipani2.gaiasentinel.online) |
+| **[Sandipani Vidyalaya](https://arvindhan.com/project/sandipani)** | Official website for a CBSE school. | [site](https://sandipani2.gaiake.com) |
 | **[Sri Krishna Enterprises](https://arvindhan.com/project/sri-krishna)** | Website for a silk and traditional fabrics showroom in Chennai. | [srikrishnas.store](https://srikrishnas.store) |
 
 ### ⚙️ Stack
